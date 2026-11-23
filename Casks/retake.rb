@@ -1,6 +1,6 @@
 cask "retake" do
-  version "0.2.0"
-  sha256 "f04b0724829addc5b363059d03c891819278544a75d77769731fd3ff2a0a9883"
+  version "0.4.0"
+  sha256 "75890bd79b64282831d07112c3aa35616dae86e793eb1f436bfd6657ba3d66d7"
 
   url "https://github.com/Bramvanosta/Retake/releases/download/v#{version}/Retake_#{version}_aarch64.dmg"
   name "Retake"
