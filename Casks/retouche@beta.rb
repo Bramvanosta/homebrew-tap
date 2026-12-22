@@ -1,6 +1,6 @@
 cask "retouche@beta" do
-  version "0.1.0-rc.8"
-  sha256 "ee607ab6a4ff3c54e69afe2ebd42cd49f2472e23e2bb5917e90785edb6c299c0"
+  version "0.1.0-rc.9"
+  sha256 "debea0d22e5650a8e79c5b5eec9f3180ec18555e4e4f7204c231258ae24e8c79"
 
   url "https://github.com/Bramvanosta/retouche/releases/download/v#{version}/Retouche-#{version}.dmg"
   name "Retouche"
